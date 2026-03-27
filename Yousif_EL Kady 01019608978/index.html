@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>YouTube</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="navbar-left">
+      <button class="menu-btn" id="menuBtn">
+        <i class="fas fa-bars"></i>
+      </button>
+      <a href="#" class="logo">
+        <i class="fab fa-youtube"></i>
+        <span>YouTube</span>
+      </a>
+    </div>
+    <div class="navbar-center">
+      <div class="search-bar">
+        <input type="text" placeholder="Search" id="searchInput" />
+        <button class="search-btn"><i class="fas fa-search"></i></button>
+      </div>
+      <button class="mic-btn"><i class="fas fa-microphone"></i></button>
+    </div>
+    <div class="navbar-right">
+      <button class="icon-btn"><i class="fas fa-video"></i></button>
+      <button class="icon-btn"><i class="fas fa-bell"></i></button>
+      <div class="avatar">S</div>
+    </div>
+  </header>
+
+  <div class="layout">
+
+    <aside class="sidebar" id="sidebar">
+      <nav class="sidebar-nav">
+        <a href="#" class="nav-item active">
+          <i class="fas fa-home"></i>
+          <span>Home</span>
+        </a>
+        <a href="#" class="nav-item">
+          <i class="fas fa-fire"></i>
+          <span>Trending</span>
+        </a>
+        <a href="#" class="nav-item">
+          <i class="fas fa-tv"></i>
+          <span>Subscriptions</span>
+        </a>
+        <div class="sidebar-divider"></div>
+        <a href="#" class="nav-item">
+          <i class="fas fa-book-open"></i>
+          <span>Library</span>
+        </a>
+        <a href="#" class="nav-item">
+          <i class="fas fa-history"></i>
+          <span>History</span>
+        </a>
+        <a href="#" class="nav-item">
+          <i class="fas fa-clock"></i>
+          <span>Watch Later</span>
+        </a>
+        <a href="#" class="nav-item">
+          <i class="fas fa-thumbs-up"></i>
+          <span>Liked Videos</span>
+        </a>
+        <div class="sidebar-divider"></div>
+        <p class="sidebar-label">EXPLORE</p>
+        <a href="#" class="nav-item">
+          <i class="fas fa-music"></i>
+          <span>Music</span>
+        </a>
+        <a href="#" class="nav-item">
+          <i class="fas fa-gamepad"></i>
+          <span>Gaming</span>
+        </a>
+        <a href="#" class="nav-item">
+          <i class="fas fa-newspaper"></i>
+          <span>News</span>
+        </a>
+        <a href="#" class="nav-item">
+          <i class="fas fa-trophy"></i>
+          <span>Sports</span>
+        </a>
+        <a href="#" class="nav-item">
+          <i class="fas fa-graduation-cap"></i>
+          <span>Learning</span>
+        </a>
+      </nav>
+    </aside>
+
+    <main class="main-content">
+      <div class="filter-chips">
+        <button class="chip active">All</button>
+        <button class="chip">Gaming</button>
+        <button class="chip">Music</button>
+        <button class="chip">Live</button>
+        <button class="chip">Technology</button>
+        <button class="chip">Science</button>
+        <button class="chip">Sports</button>
+        <button class="chip">Cooking</button>
+        <button class="chip">Travel</button>
+        <button class="chip">News</button>
+      </div>
+
+      <div class="video-grid" id="videoGrid">
+
+        <div class="video-card">
+          <a href="#" class="thumbnail-link">
+            <img class="thumbnail" src="https://picsum.photos/seed/ai2026/480/270" alt="AI Revolution 2026" />
+            <span class="duration">12:34</span>
+          </a>
+          <div class="video-info">
+            <div class="channel-avatar">A</div>
+            <div class="video-details">
+              <h3 class="video-title">AI Revolution 2026 - What You Need to Know</h3>
+              <p class="channel-name">TechVision</p>
+              <p class="video-meta">4.2M views &bull; 2 days ago</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="video-card">
+          <a href="#" class="thumbnail-link">
+            <img class="thumbnail" src="https://picsum.photos/seed/mountain/480/270" alt="Mountain Hike" />
+            <span class="duration">24:10</span>
+          </a>
+          <div class="video-info">
+            <div class="channel-avatar">N</div>
+            <div class="video-details">
+              <h3 class="video-title">Hiking the World's Most Stunning Mountains</h3>
+              <p class="channel-name">NatureWorld</p>
+              <p class="video-meta">1.8M views &bull; 5 days ago</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="video-card">
+          <a href="#" class="thumbnail-link">
+            <img class="thumbnail" src="https://picsum.photos/seed/gaming2026/480/270" alt="Gaming" />
+            <span class="duration">38:55</span>
+          </a>
+          <div class="video-info">
+            <div class="channel-avatar">G</div>
+            <div class="video-details">
+              <h3 class="video-title">Next-Gen Gaming: The Future Is Here!</h3>
+              <p class="channel-name">GamerZone</p>
+              <p class="video-meta">9.1M views &bull; 1 week ago</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="video-card">
+          <a href="#" class="thumbnail-link">
+            <img class="thumbnail" src="https://picsum.photos/seed/sushi/480/270" alt="Sushi Tutorial" />
+            <span class="duration">18:22</span>
+          </a>
+          <div class="video-info">
+            <div class="channel-avatar">C</div>
+            <div class="video-details">
+              <h3 class="video-title">Perfect Sushi at Home - Pro Chef Secrets</h3>
+              <p class="channel-name">ChefMaster</p>
+              <p class="video-meta">3.5M views &bull; 3 days ago</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="video-card">
+          <a href="#" class="thumbnail-link">
+            <img class="thumbnail" src="https://picsum.photos/seed/space2026/480/270" alt="Space Exploration" />
+            <span class="duration">45:08</span>
+          </a>
+          <div class="video-info">
+            <div class="channel-avatar">S</div>
+            <div class="video-details">
+              <h3 class="video-title">Inside NASA's Mars Mission 2026</h3>
+              <p class="channel-name">SpaceExplorer</p>
+              <p class="video-meta">11M views &bull; 4 days ago</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="video-card">
+          <a href="#" class="thumbnail-link">
+            <img class="thumbnail" src="https://picsum.photos/seed/djneon/480/270" alt="Music DJ" />
+            <span class="duration">1:12:30</span>
+          </a>
+          <div class="video-info">
+            <div class="channel-avatar">M</div>
+            <div class="video-details">
+              <h3 class="video-title">Best Electronic Mix 2026 - Full DJ Set</h3>
+              <p class="channel-name">MusicVibes</p>
+              <p class="video-meta">6.7M views &bull; 1 day ago</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="video-card">
+          <a href="#" class="thumbnail-link">
+            <img class="thumbnail" src="https://picsum.photos/seed/fitness26/480/270" alt="Fitness" />
+            <span class="duration">22:45</span>
+          </a>
+          <div class="video-info">
+            <div class="channel-avatar">F</div>
+            <div class="video-details">
+              <h3 class="video-title">30-Day Transformation Challenge - Full Plan</h3>
+              <p class="channel-name">FitLife</p>
+              <p class="video-meta">2.3M views &bull; 6 days ago</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="video-card">
+          <a href="#" class="thumbnail-link">
+            <img class="thumbnail" src="https://picsum.photos/seed/beach26/480/270" alt="Travel Beach" />
+            <span class="duration">15:50</span>
+          </a>
+          <div class="video-info">
+            <div class="channel-avatar">T</div>
+            <div class="video-details">
+              <h3 class="video-title">Hidden Paradise Islands You Must Visit in 2026</h3>
+              <p class="channel-name">TravelNow</p>
+              <p class="video-meta">820K views &bull; 2 weeks ago</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="video-card">
+          <a href="#" class="thumbnail-link">
+            <img class="thumbnail" src="https://picsum.photos/seed/robot2026/480/270" alt="Robotics" />
+            <span class="duration">29:14</span>
+          </a>
+          <div class="video-info">
+            <div class="channel-avatar">R</div>
+            <div class="video-details">
+              <h3 class="video-title">Humanoid Robots Are Taking Over - Real Footage</h3>
+              <p class="channel-name">RoboFuture</p>
+              <p class="video-meta">14M views &bull; 3 days ago</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="video-card">
+          <a href="#" class="thumbnail-link">
+            <img class="thumbnail" src="https://picsum.photos/seed/soccer26/480/270" alt="Soccer" />
+            <span class="duration">8:33</span>
+          </a>
+          <div class="video-info">
+            <div class="channel-avatar">S</div>
+            <div class="video-details">
+              <h3 class="video-title">Top 50 Goals of 2026 - Best Moments Compilation</h3>
+              <p class="channel-name">SportsHub</p>
+              <p class="video-meta">22M views &bull; 5 hours ago</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="video-card">
+          <a href="#" class="thumbnail-link">
+            <img class="thumbnail" src="https://picsum.photos/seed/crypto26/480/270" alt="Crypto" />
+            <span class="duration">33:19</span>
+          </a>
+          <div class="video-info">
+            <div class="channel-avatar">C</div>
+            <div class="video-details">
+              <h3 class="video-title">Crypto Predictions for 2026 - Expert Analysis</h3>
+              <p class="channel-name">CryptoEdge</p>
+              <p class="video-meta">5.5M views &bull; 1 week ago</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="video-card">
+          <a href="#" class="thumbnail-link">
+            <img class="thumbnail" src="https://picsum.photos/seed/design2026/480/270" alt="Design" />
+            <span class="duration">41:07</span>
+          </a>
+          <div class="video-info">
+            <div class="channel-avatar">D</div>
+            <div class="video-details">
+              <h3 class="video-title">UI/UX Design Trends Dominating 2026</h3>
+              <p class="channel-name">DesignPro</p>
+              <p class="video-meta">1.1M views &bull; 9 days ago</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </main>
+  </div>
+
+  <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
